@@ -98,6 +98,13 @@ const shows = [
         image: './assets/images/vermillion-fka-04122026.jpg',
         tickets: 'https://www.eventbrite.com/e/improv-vermillion-featuring-formerly-known-as-dollbrick-tickets-1986592557818'
     },
+    {
+        ...vermillion,
+        id: 'vermillion-20270110',
+        description: "FREE SHOW! Come see Thriller Improv and Dollbrick perform improv at Vermillion - it's gonna be a night of laughs and good vibes!",
+        date: getDate(2027, 'Jan', 10, 7, 0, 'PM'),
+        image: './assets/images/vermillion-thriller-01102027.jpg',
+    },
     // Past
     {
         id: 'forced-perspective-20250926',
